@@ -1,5 +1,5 @@
 #include "../include/BS_thread_pool.hpp"   // BS线程池库头文件
-#include "../include/ThreadPool.h"          // 你的线程池头文件
+#include "../include/ThreadPool.h"          // 我的线程池头文件
 #include <atomic>                           // 原子操作支持
 #include <chrono>                           // 时间库
 #include <cmath>                            // 数学函数
@@ -8,7 +8,7 @@
 #include <vector>                           // 动态数组
 
 /*
-* 编译命令：g++ -O3 -std=c++17 -I../include benchmark_compare.cpp -o benchmark_compare  
+* 编译命令：g++ -O3 -std=c++17 -I../include benchmark_compare_queue.cpp -o benchmark_compare_queue
 * 说明：使用最高优化级别O3，C++17标准，包含头文件目录
 */
 
